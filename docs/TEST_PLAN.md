@@ -8,7 +8,7 @@
 | Application Under Test | [Automation Exercise](https://automationexercise.com/) |
 | Test Plan Owner | Heba Al-Rubaye |
 | Version | 1.0 |
-| Status | Draft |
+| Status | Closed — see [Test Completion Report](TEST_COMPLETION_REPORT.md) |
 | Date | 20 August 2026 |
 | Repository | [playwright-typescript-automation](https://github.com/Heba-art/playwright-typescript-automation) |
 
@@ -342,4 +342,4 @@ TC-UI-001 — Register User
 
 | Name | Role | Status |
 | --- | --- | --- |
-| Heba Al-Rubaye | Project Owner and Test Automation Engineer | Draft review |
+| Heba Al-Rubaye | Project Owner and Test Automation Engineer | Closed, 9 December 2026 |

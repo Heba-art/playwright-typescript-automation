@@ -1,16 +1,16 @@
 <p align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,30:1E3A8A,60:0284C7,100:22C55E&height=230&section=header&text=Playwright%20TypeScript%20Automation&fontSize=39&fontColor=FFFFFF&fontAlignY=38&desc=Professional%20Multi-Layer%20QA%20Automation%20Portfolio&descSize=18&descAlignY=58" alt="Project Header"/>
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,30:1E3A8A,60:0284C7,100:22C55E&height=230&section=header&text=Playwright%20TypeScript%20Automation&fontSize=39&fontColor=FFFFFF&fontAlignY=38&desc=QA%20Automation%20Portfolio%20Project&descSize=18&descAlignY=58" alt="Project Header"/>
 </p>
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&pause=1000&color=0284C7&center=true&vCenter=true&width=900&lines=Reliable+UI+%7C+API+%7C+Hybrid+%7C+Accessibility+Testing;Cross-Browser+Automation+with+Playwright+%26+TypeScript;From+Formal+Test+Design+to+CI%2FCD" alt="Project Description"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&pause=1000&color=0284C7&center=true&vCenter=true&width=900&lines=Cross-Browser+UI+Automation+with+Playwright+%26+TypeScript;API+Setup+and+Cleanup+with+Playwright+Fixtures;From+Formal+Test+Design+to+CI%2FCD" alt="Project Description"/>
 
 <br>
 
 ### Building reliable automation, one test layer at a time.
 
-A professional automation framework created by  
+A test automation framework created by  
 **Heba Al-Rubaye**
 
 <br>
@@ -19,34 +19,26 @@ A professional automation framework created by
   <tr>
     <td align="center">
       <strong>20</strong><br>
-      <sub>Formal Test Cases</sub>
-    </td>
-    <td align="center">
-      <strong>10</strong><br>
-      <sub>UI Tests</sub>
+      <sub>Designed Test Cases</sub>
     </td>
     <td align="center">
       <strong>7</strong><br>
-      <sub>API Tests</sub>
-    </td>
-    <td align="center">
-      <strong>1</strong><br>
-      <sub>Hybrid Test</sub>
-    </td>
-    <td align="center">
-      <strong>2</strong><br>
-      <sub>Accessibility Tests</sub>
+      <sub>Automated UI Tests</sub>
     </td>
     <td align="center">
       <strong>3</strong><br>
       <sub>Browser Engines</sub>
+    </td>
+    <td align="center">
+      <strong>21</strong><br>
+      <sub>Executions per CI Run</sub>
     </td>
   </tr>
 </table>
 
 <br>
 
-![Status](https://img.shields.io/badge/STATUS-IN%20DEVELOPMENT-F59E0B?style=for-the-badge&logo=rocket&logoColor=white)
+![Status](https://img.shields.io/badge/STATUS-COMPLETED-22C55E?style=for-the-badge&logo=checkmarx&logoColor=white)
 ![Portfolio](https://img.shields.io/badge/QA-AUTOMATION%20PORTFOLIO-EC4899?style=for-the-badge&logo=github&logoColor=white)
 
 <br>
@@ -57,20 +49,10 @@ A professional automation framework created by
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white)
-![Axe Core](https://img.shields.io/badge/Axe_Core-663399?style=for-the-badge&logo=axe&logoColor=white)
 
 <br>
 
 [![Playwright Tests](https://github.com/Heba-art/playwright-typescript-automation/actions/workflows/playwright.yml/badge.svg)](https://github.com/Heba-art/playwright-typescript-automation/actions/workflows/playwright.yml)
-
-<br>
-
-### Explore the Project
-
-[![Application](https://img.shields.io/badge/🌐_APPLICATION-Visit-22C55E?style=for-the-badge)](https://automationexercise.com/)
-[![UI Test Cases](https://img.shields.io/badge/📋_UI-Scenarios-0284C7?style=for-the-badge)](https://automationexercise.com/test_cases)
-[![API Specification](https://img.shields.io/badge/⚡_API-Specification-F97316?style=for-the-badge)](https://automationexercise.com/api_list)
-[![GitHub Actions](https://img.shields.io/badge/⚙️_CI-Workflows-8B5CF6?style=for-the-badge)](https://github.com/Heba-art/playwright-typescript-automation/actions)
 
 <br>
 
@@ -82,16 +64,13 @@ A professional automation framework created by
   <img src="https://capsule-render.vercel.app/api?type=rect&color=0:22C55E,50:0284C7,100:1E3A8A&height=3&section=footer" width="100%" alt="divider"/>
 </p>
 
+## Project Status
 
-## Project Goals
+**Completed on 9 December 2026.**
 
-- Build a professional Playwright framework from the ground up.
-- Design formal test cases before automating them.
-- Use Page Object Model, fixtures, reusable utilities, and test-data management.
-- Cover positive, negative, end-to-end, API, hybrid, and accessibility scenarios.
-- Execute tests across Chromium, Firefox, and WebKit.
-- Run tests through GitHub Actions.
-- Generate reports, traces, screenshots, and videos for debugging.
+The project started with a formal test plan and 20 designed test cases across UI, API, hybrid and accessibility layers. It was closed after **7 UI test cases** were automated, running on Chromium, Firefox and WebKit in GitHub Actions. The remaining 13 test cases are designed and documented but not automated.
+
+The full closing summary, including planned versus delivered scope, is in the [Test Completion Report](docs/TEST_COMPLETION_REPORT.md).
 
 ## Application Under Test
 
@@ -99,128 +78,103 @@ A professional automation framework created by
 - Official UI scenarios: [Test Cases](https://automationexercise.com/test_cases)
 - Official API scenarios: [API List](https://automationexercise.com/api_list)
 
-## Technology Stack
+## Automated Test Cases
 
-- TypeScript
-- Playwright Test
-- Node.js and npm
-- Page Object Model
-- Playwright Fixtures
-- Playwright APIRequestContext
-- Axe Core
-- Git and GitHub
-- GitHub Actions
-- Playwright HTML Report
-- Traces, screenshots, and videos
+| ID | Title | Spec file | Result |
+| --- | --- | --- | --- |
+| TC-UI-001 | Register new user | `tests/ui/registration.spec.ts` | ✅ Pass (3/3 browsers) |
+| TC-UI-002 | Login with correct credentials | `tests/ui/login.spec.ts` | ✅ Pass (3/3 browsers) |
+| TC-UI-003 | Login with incorrect credentials | `tests/ui/login.spec.ts` | ✅ Pass (3/3 browsers) |
+| TC-UI-004 | Logout user | `tests/ui/login.spec.ts` | ✅ Pass (3/3 browsers) |
+| TC-UI-005 | Register with an existing email | `tests/ui/registration.spec.ts` | ✅ Pass (3/3 browsers) |
+| TC-UI-006 | Submit contact form with file upload | `tests/ui/contact-us.spec.ts` | ✅ Pass (3/3 browsers) |
+| TC-UI-007 | View products and product details | `tests/ui/products.spec.ts` | ✅ Pass (3/3 browsers) |
 
-## Test Scope
+All 20 test cases, with steps, expected results and actual results, are in [TEST_CASES.md](docs/TEST_CASES.md).
 
-The final suite will contain **20 formal automated test cases**.
+## Framework Design
 
-| Test Layer | Number | Coverage |
-| --- | ---: | --- |
-| UI | 10 | Registration, authentication, upload, products, search, cart, checkout, and invoice |
-| API | 7 | Positive and negative requests, search, authentication, and account CRUD |
-| Hybrid API + UI | 1 | API setup, UI verification, and API cleanup |
-| Accessibility | 2 | Axe scans on the home and products pages |
-| **Total** | **20** | Multi-layer automated coverage |
+- **Page Object Model.** Each page has one class with its locators in the constructor and its actions as methods. Locators describe *where* an element is; the tests check *what* it shows.
+- **Custom fixtures** (`fixtures/test-fixtures.ts`):
+  - `registeredUser` creates an account through the API before the test and deletes it after the test, whether the test passed or failed.
+  - `newUser` gives the registration test unique user data and deletes the account through the API if the test fails before its own delete step.
+  - The extended `page` fixture adds every 5xx response from the site to the HTML report as a `server error` annotation.
+- **API helpers** (`utils/account-api.ts`) for account setup and cleanup. Error messages include the HTTP status and the start of the response body.
+- **User-facing locators** (`getByRole`, `getByText`) where practical, scoped to a container when the page has duplicates.
+- **Browser dialogs** handled with `page.once('dialog', ...)` before the action that opens them.
+- **Ad blocking** with `page.route()` in the contact and products tests, so full-screen ads cannot cover the page.
+- **CI** on every push and pull request to `main`: one worker, up to two retries, a trace on the first retry, and the HTML report uploaded as an artifact.
 
-## Selected UI Test Cases
-
-| Project ID | Official Scenario | Title |
-| --- | ---: | --- |
-| TC-UI-001 | Test Case 1 | Register User |
-| TC-UI-002 | Test Case 2 | Login with correct email and password |
-| TC-UI-003 | Test Case 3 | Login with incorrect email and password |
-| TC-UI-004 | Test Case 4 | Logout User |
-| TC-UI-005 | Test Case 5 | Register User with existing email |
-| TC-UI-006 | Test Case 6 | Contact Us Form and file upload |
-| TC-UI-007 | Test Case 8 | Verify products list and product details |
-| TC-UI-008 | Test Case 9 | Search Product |
-| TC-UI-009 | Test Case 12 | Add Products to Cart |
-| TC-UI-010 | Test Case 24 | Complete purchase and download invoice |
-
-## Selected API Test Cases
-
-| Project ID | Official API | Title |
-| --- | ---: | --- |
-| TC-API-001 | API 1 | Get all products |
-| TC-API-002 | API 2 | Reject unsupported POST request to products list |
-| TC-API-003 | API 3 | Get all brands |
-| TC-API-004 | API 5 | Search for a product with a valid parameter |
-| TC-API-005 | API 6 | Reject product search without the required parameter |
-| TC-API-006 | API 10 | Verify login with invalid credentials |
-| TC-API-007 | APIs 11–14 | Create, retrieve, update, and delete a user account |
-
-## Hybrid and Accessibility Test Cases
-
-| Project ID | Type | Title |
-| --- | --- | --- |
-| TC-HYB-001 | API + UI | Create user through API, log in through UI, and delete through API |
-| TC-A11Y-001 | Accessibility | Run an Axe accessibility scan on the home page |
-| TC-A11Y-002 | Accessibility | Run an Axe accessibility scan on the products page |
-
-## Planned Project Structure
+## Project Structure
 
 ```text
 playwright-typescript-automation/
-├── .github/
-│   └── workflows/
+├── .github/workflows/playwright.yml
 ├── docs/
-│   ├── TEST_PLAN.md
-│   └── TEST_CASES.md
+│   ├── SITE_INCIDENTS.md
+│   ├── TEST_CASES.md
+│   ├── TEST_COMPLETION_REPORT.md
+│   └── TEST_PLAN.md
 ├── fixtures/
+│   └── test-fixtures.ts
 ├── pages/
+│   ├── account-status.page.ts
+│   ├── contact-us.page.ts
+│   ├── product-details.page.ts
+│   ├── products.page.ts
+│   ├── registration.page.ts
+│   └── signup-login.page.ts
 ├── test-data/
-├── tests/
-│   ├── accessibility/
-│   ├── api/
-│   ├── hybrid/
-│   └── ui/
+│   ├── files/contact-message.txt
+│   └── user-data.ts
+├── tests/ui/
+│   ├── contact-us.spec.ts
+│   ├── login.spec.ts
+│   ├── products.spec.ts
+│   └── registration.spec.ts
 ├── utils/
+│   └── account-api.ts
 ├── playwright.config.ts
-├── package.json
-└── README.md
+└── package.json
 ```
 
-## Roadmap
+## Running the Tests
 
-- [x] Create the public GitHub repository.
-- [x] Initialise Playwright with TypeScript.
-- [x] Install Chromium, Firefox, and WebKit.
-- [x] Configure the Automation Exercise base URL.
-- [x] Verify the framework with an initial smoke test.
-- [x] Configure the initial GitHub Actions workflow.
-- [ ] Write the formal test plan.
-- [ ] Document all 20 formal test cases.
-- [ ] Create the Page Object Model structure.
-- [ ] Add reusable fixtures and test-data factories.
-- [ ] Automate the 10 UI test cases.
-- [ ] Automate the 7 API test cases.
-- [ ] Automate the hybrid API and UI test case.
-- [ ] Install Axe Core.
-- [ ] Automate 2 accessibility test cases.
-- [ ] Add mobile viewport coverage.
-- [ ] Configure screenshots, videos, traces, and reporting.
-- [ ] Add reliable test-data setup and cleanup.
-- [ ] Analyse flaky tests and improve suite reliability.
-- [ ] Complete cross-browser and CI execution.
-- [ ] Publish final results and framework documentation.
+```bash
+npm ci
+npx playwright install --with-deps
+npx playwright test                          # all tests, all three browsers
+npx playwright test --project=chromium       # Chromium only
+npx playwright test tests/ui/login.spec.ts   # one file
+npx playwright show-report                   # open the HTML report
+```
 
-## Current Status
+The site under test is a shared public demo. It sometimes returns HTTP 503 or Cloudflare 520 errors; when a test fails, check the report for a `server error` annotation before changing the test.
 
-The framework setup and initial smoke verification are complete.
+## Documentation
 
-The project is currently in the **formal test design phase**. Automation of the selected business scenarios will begin after documenting the test cases, test data, preconditions, steps, expected results, and cleanup requirements.
+| Document | Contents |
+| --- | --- |
+| [Test Plan](docs/TEST_PLAN.md) | Scope, approach, environments, risks, entry and exit criteria |
+| [Test Cases](docs/TEST_CASES.md) | All 20 designed test cases with actual results |
+| [Site Incidents](docs/SITE_INCIDENTS.md) | Service errors seen during testing, with evidence |
+| [Test Completion Report](docs/TEST_COMPLETION_REPORT.md) | Planned versus delivered scope, exit criteria, lessons learned |
 
-## AI-Assisted Development Approach
+## Not Automated
 
-This project is being developed primarily through independent learning and manual implementation.
+These test cases are designed in [TEST_CASES.md](docs/TEST_CASES.md) but were not automated before the project closed:
 
-GitHub Copilot may be used selectively for a genuinely complex problem after an independent attempt. Any AI-assisted contribution will be reviewed, understood, tested, and documented before it is accepted.
+- **UI:** TC-UI-008 Search Product, TC-UI-009 Add Products to Cart, TC-UI-010 Checkout and Invoice
+- **API:** TC-API-001 to TC-API-007
+- **Hybrid:** TC-HYB-001
+- **Accessibility:** TC-A11Y-001 and TC-A11Y-002
+
+## AI-Assisted Development
+
+Most of the framework was written by hand. AI assistance (Claude) was used for code review, failure analysis, guidance on the page objects for TC-UI-006 and TC-UI-007, and the API setup and cleanup fixtures. Every AI-assisted change was reviewed, explained line by line, run locally on all three browsers and passed CI before it was merged.
 
 ## Author
 
 **Heba Al-Rubaye**
 
-[GitHub Profile](https://github.com/Heba-art)
+[GitHub](https://github.com/Heba-art) · [LinkedIn](https://www.linkedin.com/in/heba-al-rubaye-21180021b)

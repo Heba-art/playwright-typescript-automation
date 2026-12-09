@@ -1,7 +1,7 @@
 # Formal Test Cases
 
-> Total: **20 Test Cases**  
-> Execution status will be updated only after running the automated tests.
+> Total: **20 Test Cases**, 7 automated (TC-UI-001 to TC-UI-007)  
+> Project closed on 9 December 2026. Test cases marked ⬜ Not Executed were designed but not automated. See [TEST_COMPLETION_REPORT.md](TEST_COMPLETION_REPORT.md).
 
 ## UI Test Cases
 
